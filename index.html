@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Golf Dashboard</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+<div class="container">
+  <h2>AI Golf Dashboard ⛳</h2>
+
+  <!-- REGISTER -->
+  <input id="email" type="email" placeholder="Enter Email" />
+  <button onclick="register()">Register</button>
+
+  <hr>
+
+  <!-- CHARITY -->
+  <label>Select Charity</label>
+  <select id="charity">
+    <option value="Education">Education Fund</option>
+    <option value="Health">Health Support</option>
+  </select>
+  <button onclick="selectCharity()">Save Charity</button>
+
+  <div id="charityResult"></div>
+
+  <hr>
+
+  <!-- SCORE -->
+  <input id="score" type="number" placeholder="Enter Score (1-45)" />
+  <button onclick="addScore()">Add Score</button>
+
+  <div id="scores"></div>
+
+  <hr>
+
+  <!-- DRAW -->
+  <button onclick="runDraw()">Run Draw</button>
+  <div id="draw"></div>
+
+  <button onclick="checkResult()">Check Result</button>
+  <div id="result"></div>
+</div>
+
+<!-- ✅ JS MUST BE LAST -->
+<script src="./app.js" defer></script>
+
+</body>
+</html>
